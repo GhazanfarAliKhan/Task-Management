@@ -85,3 +85,4 @@ Errors are returned as `{ message, errors?: [{ field, message }] }`.
 - All input validated server-side (express-validator) and again in the UI; request bodies capped at 10 kB; operator-injection payloads rejected by type checks; search text is regex-escaped.
 - Helmet headers, CORS allow-list, rate limiting on auth routes, generic "invalid email or password" message.
 - The token is kept in `localStorage` for simplicity. For stricter setups, switch to an httpOnly cookie.
+# Task-Management
